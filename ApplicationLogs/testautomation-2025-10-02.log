@@ -1,0 +1,85 @@
+2025-10-02 18:33:52 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:33:54 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:33:55 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_183354.png
+2025-10-02 18:33:55 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:35:04 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:35:07 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:35:07 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_183507.png
+2025-10-02 18:35:08 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:37:50 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:37:52 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:37:53 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_183752.png
+2025-10-02 18:37:53 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:44:10 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:44:13 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:44:13 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_184413.png
+2025-10-02 18:44:13 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:45:11 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:45:13 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:45:14 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_184513.png
+2025-10-02 18:45:14 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:48:11 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:48:14 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:48:14 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_184814.png
+2025-10-02 18:48:14 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:52:46 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:52:49 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:52:50 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=John, middleName=A., lastName=Doe, email=john.doe@email.com, password=pass123, address=123 Main Street, city=New York, state=NY, pinCode=10001}
+2025-10-02 18:52:50 [main] ERROR page.steps.Hooks - Scenario 'Verify form submission with valid user details' failed. Screenshot saved at: E:\PratiseAutomation\ScreenShots\Verify_form_submission_with_valid_user_details_20251002_185250.png
+2025-10-02 18:52:50 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:55:47 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:55:50 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:55:51 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=John, middleName=A., lastName=Doe, email=john.doe@email.com, password=pass123, address=123 Main Street, city=New York, state=NY, pinCode=10001}
+2025-10-02 18:55:52 [main] INFO  page.method.FormMethod - Form filled successfully.
+2025-10-02 18:55:52 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=Jane, middleName=B., lastName=Smith, email=jane.smith@email.com, password=pass456, address=456 Oak Avenue, city=Toronto, state=ON, pinCode=M5H 2N2}
+2025-10-02 18:55:53 [main] INFO  page.method.FormMethod - Form filled successfully.
+2025-10-02 18:55:53 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=Alex, middleName=C., lastName=Brown, email=alex.brown@email.com, password=pass789, address=789 Pine Boulevard, city=Sydney, state=NSW, pinCode=2000}
+2025-10-02 18:55:53 [main] INFO  page.method.FormMethod - Form filled successfully.
+2025-10-02 18:55:53 [main] INFO  page.steps.Hooks - Scenario 'Verify form submission with valid user details' passed.
+2025-10-02 18:55:53 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 18:58:26 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 18:58:29 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 18:58:30 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=John, middleName=A., lastName=Doe, email=john.doe@email.com, password=pass123, address=123 Main Street, city=New York, state=NY, pinCode=10001}
+2025-10-02 18:58:31 [main] INFO  page.method.FormMethod - Form filled successfully.
+2025-10-02 18:58:31 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=Jane, middleName=B., lastName=Smith, email=jane.smith@email.com, password=pass456, address=456 Oak Avenue, city=Toronto, state=ON, pinCode=M5H 2N2}
+2025-10-02 18:58:31 [main] INFO  page.method.FormMethod - Form filled successfully.
+2025-10-02 18:58:31 [main] INFO  page.method.FormMethod - Filling form with data: {firstName=Alex, middleName=C., lastName=Brown, email=alex.brown@email.com, password=pass789, address=789 Pine Boulevard, city=Sydney, state=NSW, pinCode=2000}
+2025-10-02 18:58:32 [main] INFO  page.method.FormMethod - Form filled successfully.
+2025-10-02 18:58:32 [main] INFO  page.steps.Hooks - Scenario 'Verify form submission with valid user details' passed.
+2025-10-02 18:58:32 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
+2025-10-02 19:17:34 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 19:17:35 [main] WARN  org.testng.internal.Utils - The test method 'io.cucumber.testng.AbstractTestNGCucumberTests.runScenario' will be skipped since its data provider 'scenarios' returned an empty array or iterator. 
+2025-10-02 19:19:18 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 19:19:19 [main] WARN  org.testng.internal.Utils - The test method 'io.cucumber.testng.AbstractTestNGCucumberTests.runScenario' will be skipped since its data provider 'scenarios' returned an empty array or iterator. 
+2025-10-02 19:19:55 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 19:19:56 [main] WARN  org.testng.internal.Utils - The test method 'io.cucumber.testng.AbstractTestNGCucumberTests.runScenario' will be skipped since its data provider 'scenarios' returned an empty array or iterator. 
+2025-10-02 19:20:28 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\honey\AppData\Local\JetBrains\IdeaIC2022.2\temp-testng-customsuite.xml
+
+2025-10-02 19:20:32 [main] INFO  page.steps.Hooks - ChromeDriver initialized, window maximized, and cookies cleared.
+2025-10-02 19:20:45 [main] INFO  page.steps.Hooks - Scenario 'Verify that all left menu is working properly' passed.
+2025-10-02 19:20:45 [main] INFO  page.steps.Hooks - ChromeDriver quit successfully.
